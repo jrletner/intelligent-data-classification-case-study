@@ -1,5 +1,7 @@
 # Intelligent Data Classification Engine
 
+![Intelligent Data Classification: exact lookup, semantic search, confidence routing and human review](assets/banner.svg)
+
 > **Use AI to resolve ambiguity, deterministic logic to handle known answers, and human expertise to validate the results.**
 >
 > A case study in hybrid classification, semantic retrieval, confidence-based recommendations, and enterprise application architecture.
